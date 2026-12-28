@@ -1,7 +1,7 @@
 {
   "lebar": 640,
-  "gamma": "auto",
-  "clahe_clip": 1.0,
+  "gamma": 1.0,
+  "clahe_clip": 2.0,
   "clahe_tile": 4,
   "clahe_otomatis": true,
   "batas_tidak_rata": 0.65,
